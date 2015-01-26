@@ -15,6 +15,7 @@ El nombre de participants va ser de
 
 ### Introducció ###
 
+El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo
   1. [oriental intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/)
   1. [start_1](http://www.freesound.org/people/umwelt/sounds/66962/)
   1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
