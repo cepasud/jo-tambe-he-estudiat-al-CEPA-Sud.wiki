@@ -13,6 +13,7 @@ El nombre de participants va ser de
 
 ## Possibles sons #
 
+### Introducció i sons de preguntes ###
 
   1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
   1. [oriental intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/)
@@ -23,4 +24,7 @@ El nombre de participants va ser de
   1. [Old music box 4](http://www.freesound.org/people/Soughtaftersounds/sounds/145461/)
   1. [Mystic fields](http://www.freesound.org/people/Soughtaftersounds/sounds/145426/)
   1. [Old music box 2](http://www.freesound.org/people/Soughtaftersounds/sounds/145435/)
-  1. [Pumped](https://musopen.org/music/872/justin-mahar/pumped/) pels crèdits?
+
+### Crèdits ###
+  1. [Pumped](https://musopen.org/music/872/justin-mahar/pumped/)
+  1. [The Grind](https://musopen.org/music/1652/justin-mahar/the-grind/)
