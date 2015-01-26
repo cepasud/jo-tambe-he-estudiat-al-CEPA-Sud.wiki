@@ -15,10 +15,10 @@ El nombre de participants va ser de
 
 ### Introducció ###
 
-  1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
   1. [oriental intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/)
+  1. [start_1](http://www.freesound.org/people/umwelt/sounds/66962/)
+  1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
   1. [guitar intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145416/)
-  1. [umwelt](http://www.freesound.org/people/umwelt/sounds/66962/)
   1. [Pizzicato 3](http://www.freesound.org/people/Soughtaftersounds/sounds/145454/)
   1. [Old music box 3](http://www.freesound.org/people/Soughtaftersounds/sounds/145464/)
   1. [Old music box 4](http://www.freesound.org/people/Soughtaftersounds/sounds/145461/)
