@@ -9,6 +9,7 @@ El nombre de participants va ser de
   * Després posam qualque cosa com "#1 Joana" i apareix la primera persona entrevistada.
   * Surten les preguntes escrites i parlades
   * A continuació la persona respon.
+  * Surten els crèdits del vídeo: material utilitzat, persones involucrades, etc.
 
 ## Possibles sons #
 
