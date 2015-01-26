@@ -13,7 +13,7 @@ El nombre de participants va ser de
 
 ## Possibles sons #
 
-### Introducció i sons de preguntes ###
+### Introducció ###
 
   1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
   1. [oriental intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/)
