@@ -1,7 +1,10 @@
-# Curs 2014-2015 #
+## Edició ##
 
-El curs 2014-2015 vàrem fer la primera versió d'aquest projecte.
-El nombre de participants va ser de 
+  * Curs: 2014-2015
+  * Quadrimestre: 1 (octubre-febrer)
+  * Entrevistats: 1
+     * Joana Giménez (ESPA 4)
+  * Característiques destacades: primera edició d'aquest projecte.
 
 ## Estructura del vídeo ##
 
@@ -29,3 +32,10 @@ El so hauria de ser una espècie del so de la introducció d'[aquest](https://ww
 ### Crèdits ###
   1. [Pumped](https://musopen.org/music/872/justin-mahar/pumped/)
   1. [The Grind](https://musopen.org/music/1652/justin-mahar/the-grind/)
+
+## Crèdits ##
+
+  * Vídeo: Ainhoa Huici
+  * Tria de preguntes: Clara Jansà
+  * Tria de sons d'introducció: Candelaria de Llano, Maria Bonet, Margalida Vicens, Ainhoa Huici
+  * Coordinador: Xavier Bordoy
