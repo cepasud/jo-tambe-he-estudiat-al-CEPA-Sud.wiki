@@ -14,11 +14,11 @@
   * A continuació la persona respon.
   * Surten els crèdits del vídeo: material utilitzat, persones involucrades, etc.
 
-## Possibles sons #
+## Banda sonora #
 
-### Introducció ###
+### Sons d'introducció ###
 
-El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo
+El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo. Aquests són els possibles sons:
   1. [oriental intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/)
   1. [start_1](http://www.freesound.org/people/umwelt/sounds/66962/)
   1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
@@ -29,9 +29,16 @@ El so hauria de ser una espècie del so de la introducció d'[aquest](https://ww
   1. [Mystic fields](http://www.freesound.org/people/Soughtaftersounds/sounds/145426/)
   1. [Old music box 2](http://www.freesound.org/people/Soughtaftersounds/sounds/145435/)
 
-### Crèdits ###
+### Música del final (crèdits) ###
+
+Pels crèdits, els possibles sons són:
   1. [Pumped](https://musopen.org/music/872/justin-mahar/pumped/)
   1. [The Grind](https://musopen.org/music/1652/justin-mahar/the-grind/)
+  1. [Adventure movie](https://www.jamendo.com/en/track/1172217/adventure-movie-intro)
+  1. [Dream Loop](https://www.jamendo.com/en/track/1172227/dream-loop)
+  1. [Business sound](https://www.jamendo.com/en/track/1177373/business-music)
+
+N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=intro%20AND%20tags_idstr:%22orchestral%22)
 
 ## Crèdits ##
 
