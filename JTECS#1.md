@@ -34,7 +34,6 @@ El so hauria de ser una espècie del so de la introducció d'[aquest](https://ww
 Pels crèdits, els possibles sons són:
   1. [Pumped](https://musopen.org/music/872/justin-mahar/pumped/)
   1. [The Grind](https://musopen.org/music/1652/justin-mahar/the-grind/)
-  1. [Adventure movie](https://www.jamendo.com/en/track/1172217/adventure-movie-intro)
   1. [Dream Loop](https://www.jamendo.com/en/track/1172227/dream-loop)
   1. [Business sound](https://www.jamendo.com/en/track/1177373/business-music)
 
