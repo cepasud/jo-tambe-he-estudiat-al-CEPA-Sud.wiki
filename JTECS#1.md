@@ -4,6 +4,7 @@
   * Quadrimestre: 1 (octubre-febrer)
   * Entrevistats: 1
      * Joana Giménez (ESPA 4)
+     * Joana Rigo (Anglès i Informàtica)
   * Característiques destacades: primera edició d'aquest projecte.
 
 ## Estructura del vídeo ##
@@ -18,16 +19,7 @@
 
 ### Sons d'introducció ###
 
-El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo. Aquests són els possibles sons:
-  1. [oriental intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/)
-  1. [start_1](http://www.freesound.org/people/umwelt/sounds/66962/)
-  1. [intro](http://www.freesound.org/people/Tomdoff/sounds/218794/)
-  1. [guitar intro](http://www.freesound.org/people/Soughtaftersounds/sounds/145416/)
-  1. [Pizzicato 3](http://www.freesound.org/people/Soughtaftersounds/sounds/145454/)
-  1. [Old music box 3](http://www.freesound.org/people/Soughtaftersounds/sounds/145464/)
-  1. [Old music box 4](http://www.freesound.org/people/Soughtaftersounds/sounds/145461/)
-  1. [Mystic fields](http://www.freesound.org/people/Soughtaftersounds/sounds/145426/)
-  1. [Old music box 2](http://www.freesound.org/people/Soughtaftersounds/sounds/145435/)
+El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo. Després d'una votació popular, el so [Oriental Intro/End](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/) ha estat el triat.
 
 ### Música del final (crèdits) ###
 
