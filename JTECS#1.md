@@ -19,7 +19,7 @@
 
 ### Sons d'introducció ###
 
-El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo. Després d'una votació popular, el so [Oriental Intro/End](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/) ha estat el triat.
+El so hauria de ser una espècie del so de la introducció d'[aquest](https://www.youtube.com/watch?v=JbvXVSIZ6yw) vídeo. Després d'una votació popular, el so [Oriental Intro/End](http://www.freesound.org/people/Soughtaftersounds/sounds/145451/) ha estat el triat ((c) 2012 Soughtaftersounds CC-BY 3.0).
 
 ### Música del final (crèdits) ###
 
