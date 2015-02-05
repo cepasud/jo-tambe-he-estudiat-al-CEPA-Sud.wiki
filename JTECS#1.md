@@ -37,3 +37,7 @@ N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=in
   * Tria de preguntes: Clara Jansà
   * Tria de sons d'introducció: Candelaria de Llano, Maria Bonet, Margalida Vicens, Ainhoa Huici
   * Coordinador: Xavier Bordoy
+
+## Tipologia del vídeo ##
+
+  * El vídeo s'ha filmat amb el mòbil de n'Ainhoa. Té una resolució de `1280x720` amb 30 FPS (`ffmpeg -i <video>`).
