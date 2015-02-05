@@ -13,7 +13,7 @@
   * Després posam qualque cosa com "#1 Joana" i apareix la primera persona entrevistada.
   * Surten les preguntes escrites i parlades
   * A continuació la persona respon.
-  * Surten els crèdits del vídeo: material utilitzat, persones involucrades, etc.
+  * Surten els crèdits del vídeo: material utilitzat, persones involucrades, etc. Codi BIDI amb la web de referència al final de tot.
 
 ## Banda sonora #
 
