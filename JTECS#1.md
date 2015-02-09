@@ -46,3 +46,7 @@ N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=in
 
   * Eina utilitzada: `synfig` 0.64.3
   * Color del CEPA Sud: `92000b`
+  * Gravat amb format `YUV420p` (`arxiu` -> `mostra`) i convertit a `mpeg` mitjançant
+```
+ffmpeg -i prova.yuv -qscale 0 prova.avi
+```
