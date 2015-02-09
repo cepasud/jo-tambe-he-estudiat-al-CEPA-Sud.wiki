@@ -44,5 +44,5 @@ N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=in
 
 ## Animació de la introducció ##
 
-  * Eina utilitzada: `synfig`
+  * Eina utilitzada: `synfig` 0.64.3
   * Color del CEPA Sud: `92000b`
