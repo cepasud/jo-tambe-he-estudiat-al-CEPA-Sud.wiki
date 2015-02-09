@@ -41,3 +41,8 @@ N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=in
 ## Tipologia del vídeo ##
 
   * El vídeo s'ha filmat amb el mòbil de n'Ainhoa. Té una resolució de `1280x720` amb 30 FPS (`ffmpeg -i <video>`).
+
+## Animació de la introducció ##
+
+  * Eina utilitzada: `synfig`
+  * Color del CEPA Sud: `92000b`
