@@ -50,3 +50,4 @@ N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=in
 ```
 ffmpeg -i prova.yuv -qscale 0 prova.avi
 ```
+  * altura: -190 -> 52px
