@@ -56,5 +56,5 @@ ffmpeg -i prova.yuv -qscale 0 prova.avi
 
   * Ús de OpenShot
   * El vídeo de na Joana està rotat.
-  * `$ ffmpeg -i video\ joana.mp4 -qscale 0 video-joana-rotate2.avi -qscale 0 -vf "transpose 1"`
+  * `$ ffmpeg -i video\ joana.mp4 -qscale 0 video-joana-rotate2.avi -qscale 0 -vf "transpose=1"`
   * Per substituir el vídeo a osp: `sed -i 's/video\ joana.mp4/video-joana-rotate.ogg/g' jo\ també.osp`
