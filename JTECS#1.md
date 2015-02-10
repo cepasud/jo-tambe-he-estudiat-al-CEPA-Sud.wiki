@@ -51,3 +51,10 @@ N'hi ha moltes més a triar: [jamendo](https://www.jamendo.com/en/search?qs=q=in
 ffmpeg -i prova.yuv -qscale 0 prova.avi
 ```
   * altura: -190 -> 52px
+
+## Muntatge del vídeo ##
+
+  * Ús de OpenShot
+  * El vídeo de na Joana està rotat.
+  * `$ ffmpeg -i video\ joana.mp4 -qscale 0 video-joana-rotate2.avi -qscale 0 -vf "transpose 1"`
+  * 
