@@ -55,6 +55,5 @@ ffmpeg -i prova.yuv -qscale 0 prova.avi
 ## Muntatge del vídeo ##
 
   * Ús de OpenShot
-  * El vídeo de na Joana està rotat.
-  * `$ ffmpeg -i video\ joana.mp4 -qscale 0 video-joana-rotate2.avi -qscale 0 -vf "transpose=1"`
+  * El vídeo de na Joana i de na Maria Rigo està rotat. Per desrotar-ho, aplicar: `$ ffmpeg -i video\ joana.mp4 -qscale 0 video-joana-rotate2.avi -qscale 0 -vf "transpose=1"`. Ens els pròxims vídeo hem de rotar el mòbil de n'Ainhoa a l'esquerra 90º.
   * Per substituir el vídeo a osp: `sed -i 's/video\ joana.mp4/video-joana-rotate.ogg/g' jo\ també.osp`
