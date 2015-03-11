@@ -3,6 +3,13 @@
   * Curs: 2014-2015
   * Quadrimestre: 1 (octubre-febrer)
   * Entrevistats: 7
+      1. Joana Giménez (ESPA 4)
+      1. Joana Rigo (Anglès i Informàtica)
+      1. Maribel Sánchez (ESPA 4)
+      1. Maribel 
+      1. Eli
+      1. Rocío Coca (CFGS)
+      1. ?
   * Característiques destacades: primera edició d'aquest projecte.
 
 ## Estructura del vídeo ##
