@@ -6,10 +6,10 @@
       1. Joana Giménez (ESPA 4)
       1. Joana Rigo (Anglès i Informàtica)
       1. Maribel Sánchez (ESPA 4)
-      1. Maribel 
+      1. Maribel Gil (anglès)
       1. Eli
       1. Rocío Coca (CFGS)
-      1. ?
+      1. ? (Accés a UIB)
   * Característiques destacades: primera edició d'aquest projecte.
 
 ## Estructura del vídeo ##
